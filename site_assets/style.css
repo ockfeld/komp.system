@@ -1,0 +1,355 @@
+/* OFÖRMÖGET KOMPLEX [PRIVATE COLLECTION] — 90s PC-98 VN Front-End (No Stats Sidebar) */
+:root {
+  --brass-dark: #2b160e;
+  --brass-mid: #73432d;
+  --brass-light: #c98d63;
+  --brass-shine: #f2c59b;
+  --screen-black: #090708;
+  --panel-charcoal: #1c1210;
+  --ink-amber: #f5d6a7;
+  --ink-gold: #f7c26b;
+  --ink-rose: #eb6683;
+  --ink-green: #58c978;
+  --ink-blue: #5896e8;
+  --font-vn: "MS Gothic", "Courier New", Courier, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #120907;
+  color: var(--ink-amber);
+  font-family: var(--font-vn);
+  font-size: 14px;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+/* Main Outer Metallic Ribbed Frame */
+.sim-outer-frame {
+  max-width: 960px;
+  margin: 14px auto 32px auto;
+  background-color: var(--brass-mid);
+  border: 3px solid #000000;
+  padding: 10px;
+  box-shadow:
+    inset 0 0 0 2px var(--brass-shine),
+    inset 0 0 0 5px var(--brass-mid),
+    inset 0 0 0 7px var(--brass-dark),
+    0 10px 28px rgba(0, 0, 0, 0.8);
+}
+
+/* Top Thin Menu Strip */
+.sim-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--brass-dark);
+  border: 2px solid var(--brass-light);
+  padding: 4px 10px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--brass-shine);
+}
+
+.sim-top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sim-btn {
+  background: #3b2015;
+  color: var(--ink-amber);
+  font-family: var(--font-vn);
+  font-size: 11.5px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-top: 2px solid var(--brass-shine);
+  border-left: 2px solid var(--brass-shine);
+  border-right: 2px solid #140905;
+  border-bottom: 2px solid #140905;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.sim-btn:hover {
+  background: #593221;
+  color: #ffffff;
+}
+
+.sim-btn.active {
+  background: #1f100a;
+  color: var(--ink-gold);
+  border-top: 2px solid #140905;
+  border-left: 2px solid #140905;
+  border-right: 2px solid var(--brass-shine);
+  border-bottom: 2px solid var(--brass-shine);
+}
+
+/* =========================================================
+   FULL-WIDTH VN STAGE / DIALOGUE PANE (STATS SIDEBAR REMOVED)
+   ========================================================= */
+.sim-left-pane {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Center Location Strip ("college gates" style bar above dialogue box) */
+.location-banner-bar {
+  background: #140a07;
+  border-top: 2px solid var(--brass-shine);
+  border-left: 2px solid var(--brass-light);
+  border-right: 2px solid var(--brass-dark);
+  border-bottom: 2px solid var(--brass-dark);
+  padding: 4px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-amber);
+  letter-spacing: 0.5px;
+}
+
+/* Classic Black VN Dialogue Box with "[ Speaker ]" Header & Amber Text */
+.sim-dialogue-box {
+  background: var(--screen-black);
+  border-top: 3px solid var(--brass-shine);
+  border-left: 3px solid var(--brass-light);
+  border-right: 3px solid var(--brass-dark);
+  border-bottom: 3px solid var(--brass-dark);
+  padding: 14px 18px 16px 18px;
+  min-height: 118px;
+  cursor: pointer;
+}
+
+.sim-speaker-bracket {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--ink-amber);
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sim-dialogue-text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-amber);
+}
+
+.sim-nav-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+/* =========================================================
+   BELOW FOLD: PRIVATE COLLECTION SLOTS + FULL ESSAY READER
+   ========================================================= */
+.archive-lower-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 10px;
+  margin-top: 12px;
+  align-items: start;
+}
+
+@media (max-width: 780px) {
+  .archive-lower-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.slot-panel {
+  background: #170d0a;
+  border-top: 2px solid var(--brass-shine);
+  border-left: 2px solid var(--brass-light);
+  border-right: 2px solid var(--brass-dark);
+  border-bottom: 2px solid var(--brass-dark);
+  padding: 8px;
+}
+
+.slot-panel-title {
+  background: #3b2015;
+  color: var(--ink-gold);
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 6px;
+  border: 1px solid var(--brass-light);
+  margin-bottom: 8px;
+}
+
+.slot-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.slot-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 6px;
+  margin-bottom: 6px;
+  background: #100907;
+  border: 1px solid #4d2c1d;
+  cursor: pointer;
+  font-size: 11.5px;
+}
+
+.slot-entry:hover {
+  border-color: var(--brass-shine);
+}
+
+.slot-entry.selected {
+  background: #29160f;
+  border: 1px solid var(--ink-gold);
+}
+
+.slot-entry.sealed {
+  opacity: 0.65;
+}
+
+.slot-sub {
+  display: block;
+  font-size: 10px;
+  color: #b89572;
+}
+
+/* Unabridged Essay Sheet */
+.essay-reader-panel {
+  background: #120a08;
+  border-top: 2px solid var(--brass-shine);
+  border-left: 2px solid var(--brass-light);
+  border-right: 2px solid var(--brass-dark);
+  border-bottom: 2px solid var(--brass-dark);
+  padding: 18px 22px;
+}
+
+.essay-head {
+  border-bottom: 1px dashed var(--brass-light);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.essay-h1 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  color: var(--ink-gold);
+  line-height: 1.35;
+}
+
+.essay-byline {
+  font-size: 12px;
+  color: #c7a685;
+}
+
+.essay-h2 {
+  background: #29160f;
+  border-left: 4px solid var(--ink-rose);
+  padding: 5px 10px;
+  font-size: 14.5px;
+  color: var(--ink-amber);
+  margin: 22px 0 12px 0;
+}
+
+.essay-h3 {
+  color: var(--ink-green);
+  font-size: 13px;
+  margin: 14px 0 6px 0;
+  text-transform: uppercase;
+}
+
+.essay-reader-panel p {
+  margin: 0 0 14px 0;
+  color: var(--ink-amber);
+}
+
+.xref-panel {
+  background: #0a0504;
+  border: 1px solid var(--brass-light);
+  padding: 12px 16px;
+  margin-top: 18px;
+}
+
+.xref-panel ul, .xref-panel ol {
+  margin: 8px 0 12px 0;
+  padding-left: 20px;
+}
+
+.xref-panel li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.sim-footer {
+  margin-top: 12px;
+  background: var(--brass-dark);
+  border: 2px solid var(--brass-light);
+  padding: 8px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Backlog Modal */
+.sim-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 5, 4, 0.85);
+  z-index: 4000;
+  padding: 24px 12px;
+  overflow-y: auto;
+}
+
+.sim-modal.open {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sim-modal-box {
+  max-width: 660px;
+  width: 100%;
+  background: #140a07;
+  border: 3px solid var(--brass-shine);
+  margin-top: 24px;
+}
+
+.sim-modal-bar {
+  background: var(--brass-mid);
+  color: #fff;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-bottom: 2px solid var(--brass-shine);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sim-modal-content {
+  padding: 14px 18px;
+  max-height: 68vh;
+  overflow-y: auto;
+  font-size: 13px;
+}

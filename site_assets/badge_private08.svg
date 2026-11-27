@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31" shape-rendering="crispEdges">
+  <rect width="88" height="31" fill="#18100d"/>
+  <rect x="1" y="1" width="86" height="29" fill="none" stroke="#c98d63" stroke-width="1"/>
+  <rect x="2" y="2" width="84" height="11" fill="#6b3e29"/>
+  <text x="5" y="10" fill="#ffe0bd" font-family="monospace" font-size="8" font-weight="bold">KOMPLEX.SYS</text>
+  <text x="5" y="22" fill="#f5d9a6" font-family="monospace" font-size="7">PRIVATE [08]</text>
+  <rect x="72" y="16" width="10" height="10" fill="#e65c7a"/>
+</svg>
