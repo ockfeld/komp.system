@@ -10,7 +10,3 @@ Private collection entry (`OFÖRMÖGET_KOMPLEX_08`) styled as a 90s PC visual no
 - `site_assets/engine.js` — Interactive quote cycling, anchor navigation, save-slot switching, and log modal logic.
 - `site_assets/icon_disk.svg` — Save-slot disk icon.
 - `site_assets/badge_private08.svg` — Footer badge for Entry 08.
-
-## Usage
-
-Serve the repository over HTTP or publish via GitHub Pages so relative paths (`site_assets/...`) and `/favicon.ico` resolve cleanly.
