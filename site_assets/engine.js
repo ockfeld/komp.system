@@ -17,7 +17,7 @@ const SIM_LINES = [
   },
   {
     speaker: "[ ockfeld ]",
-    location: "tystnads-kultur // section 02",
+    location: "tystnadskultur // section 02",
     text: "\"Hearing Korn’s 'Daddy' ruptures that conditioning... Instead of staring blindly into internal trauma alone, you are hearing another man—someone who survived the exact same nightmare—project that terror outward through disciplined, heavy musical armor.\""
   },
   {
