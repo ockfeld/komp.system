@@ -4,7 +4,7 @@ Private collection entry (`OFÖRMÖGET_KOMPLEX_08`) styled as a 90s PC-98 visual
 
 ## Overview
 
-* **Live Edition:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
+* **PRIVATE COLLECTION:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
 * **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
 * **Typography:** Self-hosted `MS Gothic` (`site_assets/MS-Gothic.woff2` with `font-display: block` and preload support) across all dialogue boxes, navigation controls, and essay panes.
 
