@@ -1,4 +1,12 @@
 /* OFÖRMÖGET KOMPLEX [PRIVATE COLLECTION] — 90s PC-98 VN Front-End (No Stats Sidebar) */
+@font-face {
+  font-family: "MS Gothic";
+  src: url("MS-Gothic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
 :root {
   --brass-dark: #2b160e;
   --brass-mid: #73432d;
@@ -11,7 +19,7 @@
   --ink-rose: #eb6683;
   --ink-green: #58c978;
   --ink-blue: #5896e8;
-  --font-vn: "MS Gothic", monospace;
+  --font-vn: "MS Gothic";
 }
 
 * {
