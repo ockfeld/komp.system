@@ -24,7 +24,6 @@ komp.system/
 
 ## Related Links
 
-* [oförmöget komplex](https://ockfeld.github.io/komplex/)
 * [KOMPLEX REPO](https://github.com/ockfeld/komplex)
 * [The Ockfeld Method](https://ockfeld.blogspot.com/)
 * [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
