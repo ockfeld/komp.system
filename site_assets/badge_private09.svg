@@ -1,23 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31">
-  
-  <rect x="0" y="0" width="88" height="31" fill="#000000" />
-  
-  <rect x="1" y="1" width="86" height="29" fill="#c98d63" />
-  <rect x="1" y="1" width="86" height="1" fill="#f2c59b" />
-  <rect x="1" y="1" width="1" height="29" fill="#f2c59b" />
-  <rect x="86" y="2" width="1" height="28" fill="#2b160e" />
-  <rect x="2" y="29" width="85" height="1" fill="#2b160e" />
-  
-  <rect x="2" y="2" width="84" height="11" fill="#633824" />
-  <rect x="2" y="12" width="84" height="1" fill="#2b160e" />
-  
-  <rect x="2" y="13" width="84" height="16" fill="#120907" />
-  
-  <rect x="71" y="15" width="11" height="11" fill="#000000" />
-  <rect x="72" y="16" width="9" height="9" fill="#eb6683" />
-  <rect x="72" y="16" width="9" height="1" fill="#f59ab0" />
-  <rect x="72" y="16" width="1" height="9" fill="#f59ab0" />
-  
-  <text x="5" y="10" font-family="&#39;MS Gothic&#39;, monospace" font-size="7" font-weight="bold" fill="#f5d6a7" letter-spacing="0.3">KOMPLEX.SYS</text>
-  <text x="5" y="24" font-family="&#39;MS Gothic&#39;, monospace" font-size="8" font-weight="bold" fill="#f7c26b" letter-spacing="0.4">PRIVATE [09]</text>
+  <rect x="0" y="0" width="88" height="31" fill="#000000"/>
+  <rect x="1" y="1" width="86" height="29" fill="#c98d63"/>
+  <rect x="1" y="1" width="86" height="1" fill="#f2c59b"/>
+  <rect x="1" y="1" width="1" height="29" fill="#f2c59b"/>
+  <rect x="86" y="2" width="1" height="28" fill="#2b160e"/>
+  <rect x="2" y="29" width="85" height="1" fill="#2b160e"/>
+  <rect x="2" y="2" width="84" height="11" fill="#633824"/>
+  <rect x="2" y="12" width="84" height="1" fill="#2b160e"/>
+  <rect x="2" y="13" width="84" height="16" fill="#120907"/>
+  <rect x="71" y="15" width="11" height="11" fill="#000000"/>
+  <rect x="72" y="16" width="9" height="9" fill="#eb6683"/>
+  <rect x="72" y="16" width="9" height="1" fill="#f59ab0"/>
+  <rect x="72" y="16" width="1" height="9" fill="#f59ab0"/>
+  <text x="5" y="10" font-family="'MS Gothic', monospace" font-size="7" font-weight="bold" fill="#f5d6a7" letter-spacing="0.3" style="white-space: pre;">KOMPLEX.SYS</text>
+  <text style="white-space: pre;" x="5" y="24" letter-spacing="0.4" font-weight="bold" font-size="8" font-family="'MS Gothic', monospace" fill="#f7c26b">PRIVATE [09]</text>
 </svg>
