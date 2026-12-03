@@ -144,7 +144,8 @@ html, body {
   border-right: 3px solid var(--brass-dark);
   border-bottom: 3px solid var(--brass-dark);
   padding: 14px 18px 16px 18px;
-  min-height: 118px;
+  height: 142px;
+  overflow-y: auto;
   cursor: pointer;
 }
 
