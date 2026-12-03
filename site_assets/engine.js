@@ -1,37 +1,102 @@
 /* OFÖRMÖGET KOMPLEX [PRIVATE COLLECTION] — 90s VN Controller */
-const SIM_LINES = [
-  {
-    speaker: "[ ockfeld ]",
-    location: "private archive // node 08",
-    text: "\"To understand why modern independent music scenes fail so completely at carrying real existential weight, you have to strip away the mythology surrounding 'lo-fi authenticity' and look directly at the physics of conviction.\""
+const SIM_DATA = {
+  "slot-08": {
+    exeTitle: "OFÖRMÖGET_KOMPLEX_08.EXE // [PRIVATE COLLECTION]",
+    footerLabel: "OFÖRMÖGET_KOMPLEX_08 [PRIVATE COLLECTION]",
+    modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_08",
+    xrefId: "xref-node",
+    xrefLineIdx: 4,
+    navButtons: [
+      { label: "PROLOGUE", id: "sec-prologue", lineIdx: 0 },
+      { label: "01. TAPE HISS", id: "sec-01", lineIdx: 1 },
+      { label: "02. \"DADDY\"", id: "sec-02", lineIdx: 3 },
+      { label: "03. CONVICTION", id: "sec-03", lineIdx: 4 },
+      { label: "X-REF NODE", id: "xref-node", lineIdx: 4 }
+    ],
+    lines: [
+      {
+        speaker: "[ ockfeld ]",
+        location: "private archive // node 08",
+        text: "\"To understand why modern independent music scenes fail so completely at carrying real existential weight, you have to strip away the mythology surrounding 'lo-fi authenticity' and look directly at the physics of conviction.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "tape mechanics // section 01",
+        text: "\"Next to true musical conviction, Johnston’s style sounds like the sad piddle a puppy makes on a kitchen floor—an involuntary, powerless leak of fragility that begs for sympathy rather than commanding space.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "tape mechanics // section 01",
+        text: "\"Fidelity is never the variable that creates substance. Conviction and command of time are.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "tystnadskultur // section 02",
+        text: "\"Hearing Korn’s 'Daddy' ruptures that conditioning... Instead of staring blindly into internal trauma alone, you are hearing another man—someone who survived the exact same nightmare—project that terror outward through disciplined, heavy musical armor.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "sovereignty // section 03",
+        text: "\"True DIY energy hits straight between the eyes because the musicians actually command their instruments and refuse to self-censor—claiming total sovereignty over their own history.\""
+      }
+    ]
   },
-  {
-    speaker: "[ ockfeld ]",
-    location: "tape mechanics // section 01",
-    text: "\"Next to true musical conviction, Johnston’s style sounds like the sad piddle a puppy makes on a kitchen floor—an involuntary, powerless leak of fragility that begs for sympathy rather than commanding space.\""
-  },
-  {
-    speaker: "[ ockfeld ]",
-    location: "tape mechanics // section 01",
-    text: "\"Fidelity is never the variable that creates substance. Conviction and command of time are.\""
-  },
-  {
-    speaker: "[ ockfeld ]",
-    location: "tystnadskultur // section 02",
-    text: "\"Hearing Korn’s 'Daddy' ruptures that conditioning... Instead of staring blindly into internal trauma alone, you are hearing another man—someone who survived the exact same nightmare—project that terror outward through disciplined, heavy musical armor.\""
-  },
-  {
-    speaker: "[ ockfeld ]",
-    location: "sovereignty // section 03",
-    text: "\"True DIY energy hits straight between the eyes because the musicians actually command their instruments and refuse to self-censor—claiming total sovereignty over their own history.\""
+  "slot-09": {
+    exeTitle: "OFÖRMÖGET_KOMPLEX_09.EXE // [PRIVATE COLLECTION]",
+    footerLabel: "OFÖRMÖGET_KOMPLEX_09 [PRIVATE COLLECTION]",
+    modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_09",
+    xrefId: "xref-node-09",
+    xrefLineIdx: 4,
+    navButtons: [
+      { label: "PROLOGUE", id: "sec09-prologue", lineIdx: 0 },
+      { label: "01. MIRAGE (T-30D)", id: "sec09-01", lineIdx: 1 },
+      { label: "02. NUCLEAR BURN (T-3D)", id: "sec09-02", lineIdx: 2 },
+      { label: "03. CONTAINER", id: "sec09-03", lineIdx: 3 },
+      { label: "04. LOGIC", id: "sec09-04", lineIdx: 4 },
+      { label: "X-REF NODE", id: "xref-node-09", lineIdx: 4 }
+    ],
+    lines: [
+      {
+        speaker: "[ ockfeld ]",
+        location: "private archive // node 09",
+        text: "\"A sudden, irreversible loss reshapes memory not only forward in time, but backward as well. When a severe shock strikes shortly after you encounter an unfamiliar piece of music, the lead-up window itself locks the audio into your cognitive architecture.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "t-30d runway // section 01",
+        text: "\"Finding ‘Mirage’ a full month ahead of ███’s death establishes a different kind of memory anchor than finding a song right on the edge of a crisis... it registers the wider runway leading up to the drop-off.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "t-3d threshold // section 02",
+        text: "\"Because ‘Nuclear Burn’ was brand new to me, it had no history of routine, everyday memories to cushion or dilute it. Playing it does not just run audio; it reopens the mental space right before and right after the news hit.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "external container // section 03",
+        text: "\"A piece of music built on relentless velocity, shifting meters, and unyielding force offers an external container. It gives that shock an outside structure to press against—a place to offload disorientation and aftermath without forcing feelings into words that do not exist anyway.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "structural logic // section 04",
+        text: "\"It comes from the collision between when a sound enters your cognitive field and what happens to your world right afterward—turning passive listening into a permanent coordinate in how memory records loss.\""
+      }
+    ]
   }
-];
+};
 
+let activeSlotId = "slot-09";
 let currentIdx = 0;
 
+function getActiveLines() {
+  const slot = SIM_DATA[activeSlotId] || SIM_DATA["slot-09"];
+  return slot.lines;
+}
+
 function renderSimLine(idx) {
-  currentIdx = (idx + SIM_LINES.length) % SIM_LINES.length;
-  const item = SIM_LINES[currentIdx];
+  const lines = getActiveLines();
+  currentIdx = (idx + lines.length) % lines.length;
+  const item = lines[currentIdx];
 
   const speakerEl = document.getElementById("sim-speaker");
   const locEl = document.getElementById("sim-location");
@@ -41,7 +106,46 @@ function renderSimLine(idx) {
   if (speakerEl) speakerEl.textContent = item.speaker;
   if (locEl) locEl.textContent = item.location;
   if (textEl) textEl.textContent = item.text;
-  if (counterEl) counterEl.textContent = `0${currentIdx + 1}/0${SIM_LINES.length}`;
+  if (counterEl) counterEl.textContent = `0${currentIdx + 1}/0${lines.length}`;
+}
+
+function renderNavAndModal(slot) {
+  const navStrip = document.getElementById("sim-nav-strip");
+  if (navStrip) {
+    navStrip.innerHTML = "";
+    const prevBtn = document.createElement("button");
+    prevBtn.type = "button";
+    prevBtn.className = "sim-btn";
+    prevBtn.textContent = "◄ PREV";
+    prevBtn.onclick = () => renderSimLine(currentIdx - 1);
+    navStrip.appendChild(prevBtn);
+
+    const nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "sim-btn";
+    nextBtn.textContent = "NEXT ►";
+    nextBtn.onclick = () => renderSimLine(currentIdx + 1);
+    navStrip.appendChild(nextBtn);
+
+    slot.navButtons.forEach(btnInfo => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "sim-btn";
+      btn.textContent = btnInfo.label;
+      btn.onclick = () => jumpToAnchor(btnInfo.id, btnInfo.lineIdx);
+      navStrip.appendChild(btn);
+    });
+  }
+
+  const modalTitle = document.getElementById("sim-modal-title");
+  if (modalTitle) modalTitle.textContent = slot.modalTitle;
+
+  const modalContent = document.getElementById("sim-modal-content");
+  if (modalContent) {
+    modalContent.innerHTML = slot.lines
+      .map((line, i) => `<p><strong style="color: var(--ink-gold);">[0${i + 1}]</strong> ${line.text}</p>`)
+      .join("");
+  }
 }
 
 function jumpToAnchor(id, lineIdx) {
@@ -50,20 +154,40 @@ function jumpToAnchor(id, lineIdx) {
   if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+function jumpToActiveXref() {
+  const slot = SIM_DATA[activeSlotId];
+  if (slot) {
+    jumpToAnchor(slot.xrefId, slot.xrefLineIdx);
+  }
+}
+
 function selectSimSlot(slotId) {
   document.querySelectorAll(".slot-entry").forEach(el => el.classList.remove("selected"));
   const active = document.getElementById(slotId);
   if (active) active.classList.add("selected");
 
-  const essayEl = document.getElementById("essay-08-article");
+  const essay08El = document.getElementById("essay-08-article");
+  const essay09El = document.getElementById("essay-09-article");
   const sealedEl = document.getElementById("sealed-notice");
+  const topbarTitle = document.getElementById("sim-topbar-title");
+  const footerLabel = document.getElementById("sim-footer-label");
 
-  if (slotId === "slot-08") {
+  if (SIM_DATA[slotId]) {
+    activeSlotId = slotId;
+    const slot = SIM_DATA[slotId];
+
     if (sealedEl) sealedEl.style.display = "none";
-    if (essayEl) essayEl.style.display = "block";
+    if (essay08El) essay08El.style.display = slotId === "slot-08" ? "block" : "none";
+    if (essay09El) essay09El.style.display = slotId === "slot-09" ? "block" : "none";
+
+    if (topbarTitle) topbarTitle.textContent = slot.exeTitle;
+    if (footerLabel) footerLabel.textContent = slot.footerLabel;
+
+    renderNavAndModal(slot);
     renderSimLine(0);
   } else {
-    if (essayEl) essayEl.style.display = "none";
+    if (essay08El) essay08El.style.display = "none";
+    if (essay09El) essay09El.style.display = "none";
     if (sealedEl) {
       sealedEl.style.display = "block";
       document.getElementById("sealed-slot-label").textContent = active.getAttribute("data-title");
@@ -79,7 +203,7 @@ function toggleSimModal(open) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  renderSimLine(0);
+  selectSimSlot("slot-09");
 
   const box = document.getElementById("sim-dialogue-box");
   if (box) {

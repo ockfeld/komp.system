@@ -1,25 +1,30 @@
 # komp.system
 
-Private collection entry (`OFÖRMÖGET_KOMPLEX_08`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
+Private collection entries (`OFÖRMÖGET_KOMPLEX_08` & `OFÖRMÖGET_KOMPLEX_09`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
 
 ## Overview
 
 * **PRIVATE COLLECTION:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
 * **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-* **Typography:** Self-hosted `MS Gothic` (`site_assets/MS-Gothic.woff2` with `font-display: block` and preload support) across all dialogue boxes, navigation controls, and essay panes.
+* **Typography:** Self-hosted `MS Gothic` (`site_assets/MS-Gothic.woff2` with preload support) across all dialogue boxes, navigation controls, and essay panes.
+
+## Entries
+
+* **ENTRY 08 (`2026-11-27`):** *Conviction Over Fidelity: From Demo Tape Authority to the Shattering of Silence*
+* **ENTRY 09 (`2026-12-03`):** *Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn*
 
 ## Project Structure
 
 ```text
 komp.system/
-├── index.html                        # Main VN front-end, quote box, save slots, Essay 08 reader, and backlog modal
+├── index.html                        # Main VN front-end, quote box, save slots, Essay 08 & 09 readers, and backlog modal
 ├── favicon.ico                       # Root browser tab icon
 └── site_assets/
     ├── style.css                     # PC-98 frame, dialogue box, slot panel, @font-face, and typography styles
-    ├── engine.js                     # Interactive quote cycling, anchor navigation, save-slot switching, and log modal logic
+    ├── engine.js                     # Slot-aware quote cycling, anchor navigation, save-slot switching, and log modal logic
     ├── MS-Gothic.woff2               # Self-hosted MS Gothic web font
     ├── icon_disk.svg                 # Save-slot disk icon
-    └── badge_private08.svg           # Footer badge for Entry 08
+    └── badge_private08.svg           # Footer badge
 ```
 
 ## Related Links

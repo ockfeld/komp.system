@@ -14,18 +14,18 @@
   <div class="sim-outer-frame">
     <!-- Top Menu Bar -->
     <div class="sim-topbar">
-      <span>OFÖRMÖGET_KOMPLEX_08.EXE // [PRIVATE COLLECTION]</span>
+      <span id="sim-topbar-title">OFÖRMÖGET_KOMPLEX_09.EXE // [PRIVATE COLLECTION]</span>
       <div class="sim-top-actions">
-        <button type="button" class="sim-btn" onclick="selectSimSlot('slot-08')">ARCHIVE</button>
+        <button type="button" class="sim-btn" onclick="selectSimSlot(activeSlotId)">ARCHIVE</button>
         <button type="button" class="sim-btn" onclick="toggleSimModal(true)">LOG</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('xref-node', 4)">X-REF</button>
+        <button type="button" class="sim-btn" onclick="jumpToActiveXref()">X-REF</button>
         <a class="sim-btn" href="https://ockfeld.github.io/komplex/" target="_blank" rel="noopener">PUBLIC EDITION</a>
       </div>
     </div>
 
     <!-- Full-Width Dialogue & Navigation Pane -->
     <div class="sim-left-pane">
-      <div class="location-banner-bar" id="sim-location">private archive // node 08</div>
+      <div class="location-banner-bar" id="sim-location">private archive // node 09</div>
 
       <div class="sim-dialogue-box" id="sim-dialogue-box" title="Click to advance quote">
         <div class="sim-speaker-bracket">
@@ -35,23 +35,17 @@
         <p class="sim-dialogue-text" id="sim-text"></p>
       </div>
 
-      <div class="sim-nav-strip">
-        <button type="button" class="sim-btn" onclick="renderSimLine(currentIdx - 1)">◄ PREV</button>
-        <button type="button" class="sim-btn" onclick="renderSimLine(currentIdx + 1)">NEXT ►</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('sec-prologue', 0)">PROLOGUE</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('sec-01', 1)">01. TAPE HISS</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('sec-02', 3)">02. "DADDY"</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('sec-03', 4)">03. CONVICTION</button>
-        <button type="button" class="sim-btn" onclick="jumpToAnchor('xref-node', 4)">X-REF NODE</button>
+      <div class="sim-nav-strip" id="sim-nav-strip">
+        <!-- Dynamically populated per active slot -->
       </div>
     </div>
 
-    <!-- Lower Grid: [PRIVATE COLLECTION] Save Slots + Full Unabridged Essay 08 -->
+    <!-- Lower Grid: [PRIVATE COLLECTION] Save Slots + Full Unabridged Essays -->
     <div class="archive-lower-grid">
       <aside class="slot-panel">
         <div class="slot-panel-title">[PRIVATE COLLECTION]</div>
         <ul class="slot-list">
-          <li class="slot-entry selected" id="slot-08" data-title="OFÖRMÖGET_KOMPLEX_08" onclick="selectSimSlot('slot-08')">
+          <li class="slot-entry" id="slot-08" data-title="OFÖRMÖGET_KOMPLEX_08" onclick="selectSimSlot('slot-08')">
             <img src="site_assets/icon_disk.svg" alt="Slot" width="22" height="22">
             <div>
               <strong>ENTRY 08</strong>
@@ -59,12 +53,12 @@
               <span class="slot-sub" style="color: var(--ink-green);">2026-11-27 [ACTIVE]</span>
             </div>
           </li>
-          <li class="slot-entry sealed" id="slot-09" data-title="OFÖRMÖGET_KOMPLEX_09 [SEALED]" onclick="selectSimSlot('slot-09')">
-            <img src="site_assets/icon_disk.svg" alt="Slot" width="22" height="22" style="filter: grayscale(100%);">
+          <li class="slot-entry selected" id="slot-09" data-title="OFÖRMÖGET_KOMPLEX_09" onclick="selectSimSlot('slot-09')">
+            <img src="site_assets/icon_disk.svg" alt="Slot" width="22" height="22">
             <div>
               <strong>ENTRY 09</strong>
-              <span class="slot-sub">Reserved Slot</span>
-              <span class="slot-sub" style="color: var(--ink-rose);">[SEALED]</span>
+              <span class="slot-sub">Context, Timing, and Acoustic Anchors</span>
+              <span class="slot-sub" style="color: var(--ink-green);">2026-12-03 [ACTIVE]</span>
             </div>
           </li>
           <li class="slot-entry sealed" id="slot-10" data-title="OFÖRMÖGET_KOMPLEX_10 [SEALED]" onclick="selectSimSlot('slot-10')">
@@ -82,10 +76,11 @@
         <div id="sealed-notice" style="display: none; text-align: center; padding: 24px 12px;">
           <p style="color: var(--ink-rose); font-weight: bold;">[SEALED PRIVATE COLLECTION SLOT]</p>
           <p id="sealed-slot-label" style="color: var(--ink-gold);"></p>
-          <button type="button" class="sim-btn" onclick="selectSimSlot('slot-08')">RETURN TO ENTRY 08</button>
+          <button type="button" class="sim-btn" onclick="selectSimSlot('slot-09')">RETURN TO ENTRY 09</button>
         </div>
 
-        <article id="essay-08-article">
+        <!-- ESSAY 08 -->
+        <article id="essay-08-article" style="display: none;">
           <header class="essay-head" id="sec-prologue">
             <h1 class="essay-h1">Conviction Over Fidelity: From Demo Tape Authority to the Shattering of Silence</h1>
             <div class="essay-byline">
@@ -148,6 +143,75 @@
             </ol>
           </section>
         </article>
+
+        <!-- ESSAY 09 -->
+        <article id="essay-09-article">
+          <header class="essay-head" id="sec09-prologue">
+            <h1 class="essay-h1">Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn</h1>
+            <div class="essay-byline">
+              <em>Posted by ockfeld @ December 3, 2026</em><br>
+              <em>Archive ID: OFÖRMÖGET_KOMPLEX_09 [PRIVATE COLLECTION]</em>
+            </div>
+          </header>
+
+          <p>A sudden, irreversible loss reshapes memory not only forward in time, but backward as well. When a severe shock strikes shortly after you encounter an unfamiliar piece of music, the lead-up window itself locks the audio into your cognitive architecture. Rather than remaining a detached listening experience, the recording becomes bound to a specific chronological threshold—marking the final stretch of an intact world and absorbing the impact the moment that world breaks.</p>
+
+          <p>In the run-up to ███ shooting himself in the head, two tracks entered my rotation at distinct intervals: Jean-Luc Ponty’s “Mirage” a month prior to the event, and Brand X’s “Nuclear Burn” just three days before it. Looked at together through the structural lens of <em>oförmöget komplex</em>, those two discovery points trace how a baseline of ordinary continuity gives way to sudden rupture—and how external sound gets pressed into service when internal processing is overwhelmed.</p>
+
+          <h2 class="essay-h2" id="sec09-01">1. The Month-Long Runway: “Mirage”</h2>
+
+          <p>Finding “Mirage” a full month ahead of ███’s death establishes a different kind of memory anchor than finding a song right on the edge of a crisis. Across a thirty-day lead-in, a newly discovered track has room to settle into ordinary days, shifting moods, and routine environments before a catastrophic event recontextualizes everything around it.</p>
+
+          <ul>
+            <li><strong>An Unbroken Baseline:</strong> A month out from the loss, “Mirage” belongs to the stretch of time when forward motion still felt normal and unfractured. It carries the texture of a period prior to the rupture—a span that had not yet been split into “before” and “after.”</li>
+            <li><strong>Retroactive Framing:</strong> Even with a thirty-day buffer, hindsight turns the track into a marker of the outer perimeter. Listening back does not carry the immediate spike of a three-day countdown; instead, it registers the wider runway leading up to the drop-off.</li>
+          </ul>
+
+          <h2 class="essay-h2" id="sec09-02">2. The Imprint of Discovery and the Three-Day Threshold</h2>
+
+          <p>Our brains build neural associations around what we are actively taking in, learning, and feeling at any given moment. When you discover a new track, your mind is still mapping its patterns and assigning emotional weight to it. When severe trauma hits before that mapping is complete—as happened with “Nuclear Burn” three days before ███’s passing—proximity fuses the song and the shock into a single permanent anchor.</p>
+
+          <ul>
+            <li><strong>Sonic Snapshot:</strong> Because “Nuclear Burn” was brand new to me, it had no history of routine, everyday memories to cushion or dilute it. Its primary identity became bound to that narrow three-day window before impact and the sudden collapse that followed. Playing it does not just run audio; it reopens the mental space right before and right after the news hit.</li>
+            <li><strong>Nervous-System Time Stamp:</strong> Without years of prior associations to absorb the blow, the track takes on the immediate weight of the event itself, acting as an uninsulated time stamp on the nervous system.</li>
+          </ul>
+
+          <h2 class="essay-h2" id="sec09-03">3. Music as an External Container</h2>
+
+          <p>When something as sudden, violent, and final as ███’s suicide happens, the mind struggles to hold that scale of shock internally. Grief that abrupt and dense cannot sit neatly inside ordinary thought or language.</p>
+
+          <p>A piece of music built on relentless velocity, shifting meters, and unyielding force offers an external container. It gives that shock an outside structure to press against—a place to offload disorientation and aftermath without forcing feelings into words that do not exist anyway.</p>
+
+          <h2 class="essay-h2" id="sec09-04">4. Structural Logic in <em>oförmöget komplex</em></h2>
+
+          <p>Where <em>oförmöget komplex</em> dissects psychological states like a system or an architectural diagram rather than leaving them as loose confession, this pair of discovery points—a month out with “Mirage” and three days out with “Nuclear Burn”—exposes the mechanics behind the feeling.</p>
+
+          <p>It shows that the weight of a song is never purely acoustic or chronological in isolation. It comes from the collision between when a sound enters your cognitive field and what happens to your world right afterward—turning passive listening into a permanent coordinate in how memory records loss.</p>
+
+          <section class="xref-panel" id="xref-node-09">
+            <h2 class="essay-h2" style="margin-top: 0;">Cross-Reference Node // Pre-Rupture Chronology &amp; Acoustic Containment</h2>
+
+            <h3 class="essay-h3">Linked Entries</h3>
+            <ul>
+              <li>
+                <strong>PRE-CONCEPTION DRAFT — “Context, Timing, and Acoustic Anchors”</strong><br>
+                Jean-Luc Ponty (“Mirage”, T-30d) &amp; Brand X (“Nuclear Burn”, T-3d) // Pre-Rupture Runway, Shock Imprint, &amp; External Containment
+              </li>
+              <li>
+                <strong>OFÖRMÖGET KOMPLEX — ESSAY 09: “Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn”</strong> (<code>2026-12-03</code>) <code>[PRIVATE COLLECTION]</code><br>
+                Active <em>komp.system</em> Sequence Integration // T-30d Runway vs. T-3d Shock Threshold
+              </li>
+            </ul>
+
+            <h3 class="essay-h3">Genealogical Synthesis</h3>
+            <p>Originated as an early conceptual seed prior to the launch of <em>oförmöget komplex</em> and integrated into the active <em>komp.system</em> sequence on December 3, 2026:</p>
+            <ol>
+              <li><strong>Temporal Coordinates:</strong> Establishes the pre-rupture chronology around ███’s death—contrasting a T-30d baseline (“Mirage”) against a T-3d shock threshold (“Nuclear Burn”).</li>
+              <li><strong>Acoustic Containment:</strong> Defines how high-velocity, shifting-meter instrumentation absorbs acute trauma when internal language fails.</li>
+              <li><strong>Sequence Integration:</strong> Bridges pre-conception reserve material directly into the active <em>komp.system</em> architecture.</li>
+            </ol>
+          </section>
+        </article>
       </main>
     </div>
 
@@ -160,8 +224,8 @@
         <a class="sim-btn" href="https://omma-stjarna.blogspot.com/" target="_blank" rel="noopener">ÖMMA STJÄRNA</a>
         <a class="sim-btn" href="https://ockfeld.github.io/THE-OCKFELD-REPORT/" target="_blank" rel="noopener">THE OCKFELD REPORT</a>
       </div>
-      <div style="color: var(--ink-amber);">
-        OFÖRMÖGET_KOMPLEX_08 [PRIVATE COLLECTION]
+      <div style="color: var(--ink-amber);" id="sim-footer-label">
+        OFÖRMÖGET_KOMPLEX_09 [PRIVATE COLLECTION]
       </div>
     </footer>
   </div>
@@ -170,15 +234,11 @@
   <div class="sim-modal" id="sim-backlog-modal">
     <div class="sim-modal-box">
       <div class="sim-modal-bar">
-        <span>SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_08</span>
+        <span id="sim-modal-title">SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_09</span>
         <button type="button" class="sim-btn" onclick="toggleSimModal(false)">×</button>
       </div>
-      <div class="sim-modal-content">
-        <p><strong style="color: var(--ink-gold);">[01]</strong> "To understand why modern independent music scenes fail so completely at carrying real existential weight, you have to strip away the mythology surrounding 'lo-fi authenticity' and look directly at the physics of conviction."</p>
-        <p><strong style="color: var(--ink-gold);">[02]</strong> "Next to true musical conviction, Johnston’s style sounds like the sad piddle a puppy makes on a kitchen floor—an involuntary, powerless leak of fragility that begs for sympathy rather than commanding space."</p>
-        <p><strong style="color: var(--ink-gold);">[03]</strong> "Fidelity is never the variable that creates substance. Conviction and command of time are."</p>
-        <p><strong style="color: var(--ink-gold);">[04]</strong> "Hearing Korn’s 'Daddy' ruptures that conditioning... Instead of staring blindly into internal trauma alone, you are hearing another man—someone who survived the exact same nightmare—project that terror outward through disciplined, heavy musical armor."</p>
-        <p><strong style="color: var(--ink-gold);">[05]</strong> "True DIY energy hits straight between the eyes because the musicians actually command their instruments and refuse to self-censor—claiming total sovereignty over their own history."</p>
+      <div class="sim-modal-content" id="sim-modal-content">
+        <!-- Dynamically populated per active slot -->
       </div>
     </div>
   </div>
