@@ -24,7 +24,8 @@ komp.system/
     ├── engine.js                     # Slot-aware quote cycling, anchor navigation, save-slot switching, and log modal logic
     ├── MS-Gothic.woff2               # Self-hosted MS Gothic web font
     ├── icon_disk.svg                 # Save-slot disk icon
-    └── badge_private08.svg           # Footer badge
+    ├── badge_private08.svg           # Entry 08 footer badge
+    └── badge_private09.svg           # Entry 09 footer badge
 ```
 
 ## Related Links

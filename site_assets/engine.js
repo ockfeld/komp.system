@@ -3,6 +3,8 @@ const SIM_DATA = {
   "slot-08": {
     exeTitle: "OFÖRMÖGET_KOMPLEX_08.EXE // [PRIVATE COLLECTION]",
     footerLabel: "OFÖRMÖGET_KOMPLEX_08 [PRIVATE COLLECTION]",
+    badgeSrc: "site_assets/badge_private08.svg",
+    badgeAlt: "KOMPLEX.SYS PRIVATE [08]",
     modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_08",
     xrefId: "xref-node",
     xrefLineIdx: 4,
@@ -44,6 +46,8 @@ const SIM_DATA = {
   "slot-09": {
     exeTitle: "OFÖRMÖGET_KOMPLEX_09.EXE // [PRIVATE COLLECTION]",
     footerLabel: "OFÖRMÖGET_KOMPLEX_09 [PRIVATE COLLECTION]",
+    badgeSrc: "site_assets/badge_private09.svg",
+    badgeAlt: "KOMPLEX.SYS PRIVATE [09]",
     modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_09",
     xrefId: "xref-node-09",
     xrefLineIdx: 4,
@@ -171,6 +175,7 @@ function selectSimSlot(slotId) {
   const sealedEl = document.getElementById("sealed-notice");
   const topbarTitle = document.getElementById("sim-topbar-title");
   const footerLabel = document.getElementById("sim-footer-label");
+  const footerBadge = document.getElementById("sim-footer-badge");
 
   if (SIM_DATA[slotId]) {
     activeSlotId = slotId;
@@ -182,6 +187,10 @@ function selectSimSlot(slotId) {
 
     if (topbarTitle) topbarTitle.textContent = slot.exeTitle;
     if (footerLabel) footerLabel.textContent = slot.footerLabel;
+    if (footerBadge) {
+      footerBadge.src = slot.badgeSrc;
+      footerBadge.alt = slot.badgeAlt;
+    }
 
     renderNavAndModal(slot);
     renderSimLine(0);
