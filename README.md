@@ -1,4 +1,4 @@
-# komp.system
+# KOMP.SYSTEM
 
 Private collection entries (`OFÖRMÖGET_KOMPLEX_08` & `OFÖRMÖGET_KOMPLEX_09`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
 
