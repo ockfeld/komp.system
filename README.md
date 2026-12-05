@@ -5,7 +5,7 @@ Private collection entries (`OFÖRMÖGET_KOMPLEX_08` & `OFÖRMÖGET_KOMPLEX_09`)
 ## Overview
 
 * **PRIVATE COLLECTION:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
-* **Public Edition:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
+* **PUBLIC COLLECTION:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
 * **Typography:** Self-hosted `MS Gothic` (`site_assets/MS-Gothic.woff2` with preload support) across all dialogue boxes, navigation controls, and essay panes.
 
 ## Entries
