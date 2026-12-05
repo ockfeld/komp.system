@@ -332,6 +332,15 @@ html, body {
   gap: 6px;
 }
 
+.sim-copyright {
+  flex-basis: 100%;
+  text-align: right;
+  font-size: 11px;
+  color: #c7a685;
+  padding-top: 4px;
+  border-top: 1px dashed rgba(201, 141, 99, 0.35);
+}
+
 /* Backlog Modal */
 .sim-modal {
   display: none;
