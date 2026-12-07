@@ -1,6 +1,6 @@
 # KOMP.SYSTEM
 
-Private collection entries (`OFÖRMÖGET_KOMPLEX_08` & `OFÖRMÖGET_KOMPLEX_09`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
+Private collection entries (`OFÖRMÖGET_KOMPLEX_08`, `OFÖRMÖGET_KOMPLEX_09`, & `OFÖRMÖGET_KOMPLEX_10`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
 
 ## Overview
 
@@ -12,12 +12,13 @@ Private collection entries (`OFÖRMÖGET_KOMPLEX_08` & `OFÖRMÖGET_KOMPLEX_09`)
 
 * **ENTRY 08 (`2026-11-27`):** *Conviction Over Fidelity: From Demo Tape Authority to the Shattering of Silence*
 * **ENTRY 09 (`2026-12-03`):** *Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn*
+* **ENTRY 10 (`2026-12-07`):** *The Invariant Archetype: Mr. Gone, Weather Report, and the Mechanics of Perpetration*
 
 ## Project Structure
 
 ```text
 komp.system/
-├── index.html                        # Main VN front-end, quote box, save slots, Essay 08 & 09 readers, and backlog modal
+├── index.html                        # Main VN front-end, quote box, save slots, Essay 08–10 readers, and backlog modal
 ├── favicon.ico                       # Root browser tab icon
 └── site_assets/
     ├── style.css                     # PC-98 frame, dialogue box, slot panel, @font-face, and typography styles
@@ -25,7 +26,8 @@ komp.system/
     ├── MS-Gothic.woff2               # Self-hosted MS Gothic web font
     ├── icon_disk.svg                 # Save-slot disk icon
     ├── badge_private08.svg           # Entry 08 footer badge
-    └── badge_private09.svg           # Entry 09 footer badge
+    ├── badge_private09.svg           # Entry 09 footer badge
+    └── badge_private10.svg           # Entry 10 footer badge
 ```
 
 ## Related Links
