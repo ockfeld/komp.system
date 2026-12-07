@@ -86,14 +86,57 @@ const SIM_DATA = {
         text: "\"It comes from the collision between when a sound enters your cognitive field and what happens to your world right afterward—turning passive listening into a permanent coordinate in how memory records loss.\""
       }
     ]
+  },
+  "slot-10": {
+    exeTitle: "OFÖRMÖGET_KOMPLEX_10.EXE // [PRIVATE COLLECTION]",
+    footerLabel: "OFÖRMÖGET_KOMPLEX_10 [PRIVATE COLLECTION]",
+    badgeSrc: "site_assets/badge_private10.svg",
+    badgeAlt: "KOMPLEX.SYS PRIVATE [10]",
+    modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_10",
+    xrefId: "xref-node-10",
+    xrefLineIdx: 4,
+    navButtons: [
+      { label: "PROLOGUE", id: "sec10-prologue", lineIdx: 0 },
+      { label: "01. THE MAXX", id: "sec10-01", lineIdx: 1 },
+      { label: "02. MR. GONE (1978)", id: "sec10-02", lineIdx: 2 },
+      { label: "03. LEDGER SEAL", id: "sec10-03", lineIdx: 4 },
+      { label: "X-REF NODE", id: "xref-node-10", lineIdx: 4 }
+    ],
+    lines: [
+      {
+        speaker: "[ ockfeld ]",
+        location: "private archive // node 10",
+        text: "\"When you strip away the biographical names, the geographic coordinates, and the surface aesthetics of any single case, a harder structural truth emerges: perpetration is an invariant archetype.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "the maxx // section 01",
+        text: "\"Recognizing that 'Mr. Gone' is a historical constant rather than a personal curse is the final step in the transfer of blame. It proves that what happened to you had nothing to do with who you were as a child.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "weather report // section 02",
+        text: "\"Instead of collapsing into chaotic panic, 'The Pursuit of the Woman with the Feathered Hat' channels the tension of pursuit into strict, synchronized kinetic momentum... proving that maintaining internal rhythmic lock keeps the psyche intact.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "somatic-deductive // section 02",
+        text: "\"You do not defeat the fog or the pursuit by freezing inside it; you lock onto an unshakeable internal rhythm and observe the landscape with cold clarity.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "ledger sealed // section 03",
+        text: "\"By mapping the chronology, locking down the low-end frequencies, and refusing to carry a single gram of the perpetrator's shame, the survivor steps permanently out of the Outback and back into sovereign reality.\""
+      }
+    ]
   }
 };
 
-let activeSlotId = "slot-09";
+let activeSlotId = "slot-10";
 let currentIdx = 0;
 
 function getActiveLines() {
-  const slot = SIM_DATA[activeSlotId] || SIM_DATA["slot-09"];
+  const slot = SIM_DATA[activeSlotId] || SIM_DATA["slot-10"];
   return slot.lines;
 }
 
@@ -172,6 +215,7 @@ function selectSimSlot(slotId) {
 
   const essay08El = document.getElementById("essay-08-article");
   const essay09El = document.getElementById("essay-09-article");
+  const essay10El = document.getElementById("essay-10-article");
   const sealedEl = document.getElementById("sealed-notice");
   const topbarTitle = document.getElementById("sim-topbar-title");
   const footerLabel = document.getElementById("sim-footer-label");
@@ -184,6 +228,7 @@ function selectSimSlot(slotId) {
     if (sealedEl) sealedEl.style.display = "none";
     if (essay08El) essay08El.style.display = slotId === "slot-08" ? "block" : "none";
     if (essay09El) essay09El.style.display = slotId === "slot-09" ? "block" : "none";
+    if (essay10El) essay10El.style.display = slotId === "slot-10" ? "block" : "none";
 
     if (topbarTitle) topbarTitle.textContent = slot.exeTitle;
     if (footerLabel) footerLabel.textContent = slot.footerLabel;
@@ -197,6 +242,7 @@ function selectSimSlot(slotId) {
   } else {
     if (essay08El) essay08El.style.display = "none";
     if (essay09El) essay09El.style.display = "none";
+    if (essay10El) essay10El.style.display = "none";
     if (sealedEl) {
       sealedEl.style.display = "block";
       document.getElementById("sealed-slot-label").textContent = active.getAttribute("data-title");
@@ -212,7 +258,7 @@ function toggleSimModal(open) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  selectSimSlot("slot-09");
+  selectSimSlot("slot-10");
 
   const box = document.getElementById("sim-dialogue-box");
   if (box) {
