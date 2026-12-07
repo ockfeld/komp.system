@@ -125,7 +125,7 @@ const SIM_DATA = {
       },
       {
         speaker: "[ ockfeld ]",
-        location: "somatic-deductive // section 02",
+        location: "somatic-deductive lens // section 02",
         text: "\"You do not defeat the fog or the pursuit by freezing inside it; you lock onto an unshakeable internal rhythm and observe the landscape with cold clarity.\""
       },
       {
