@@ -94,13 +94,13 @@ const SIM_DATA = {
     badgeAlt: "KOMPLEX.SYS PRIVATE [10]",
     modalTitle: "SCRIPT_LOG // OFÖRMÖGET_KOMPLEX_10",
     xrefId: "xref-node-10",
-    xrefLineIdx: 4,
+    xrefLineIdx: 5,
     navButtons: [
       { label: "PROLOGUE", id: "sec10-prologue", lineIdx: 0 },
       { label: "01. THE MAXX", id: "sec10-01", lineIdx: 1 },
       { label: "02. MR. GONE (1978)", id: "sec10-02", lineIdx: 2 },
-      { label: "03. LEDGER SEAL", id: "sec10-03", lineIdx: 4 },
-      { label: "X-REF NODE", id: "xref-node-10", lineIdx: 4 }
+      { label: "03. LEDGER SEAL", id: "sec10-03", lineIdx: 5 },
+      { label: "X-REF NODE", id: "xref-node-10", lineIdx: 5 }
     ],
     lines: [
       {
@@ -112,6 +112,11 @@ const SIM_DATA = {
         speaker: "[ ockfeld ]",
         location: "the maxx // section 01",
         text: "\"Recognizing that 'Mr. Gone' is a historical constant rather than a personal curse is the final step in the transfer of blame. It proves that what happened to you had nothing to do with who you were as a child.\""
+      },
+      {
+        speaker: "[ ockfeld ]",
+        location: "title track ambiguity // section 02",
+        text: "\"On the title track itself, that name carries an unresolved, shifting ambiguity that mirrors the exact sleight-of-hand inside The Maxx—something can be right inside the frame yet never fully pinned down.\""
       },
       {
         speaker: "[ ockfeld ]",
