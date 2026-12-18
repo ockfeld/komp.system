@@ -33,6 +33,14 @@
 * {
   box-sizing: border-box;
   border-radius: 0 !important;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 html, body {
@@ -146,6 +154,8 @@ html, body {
   padding: 14px 18px 16px 18px;
   height: 142px;
   overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   cursor: pointer;
 }
 
@@ -350,6 +360,8 @@ html, body {
   z-index: 4000;
   padding: 24px 12px;
   overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .sim-modal.open {
@@ -381,5 +393,7 @@ html, body {
   padding: 14px 18px;
   max-height: 68vh;
   overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   font-size: 13px;
 }
