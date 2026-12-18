@@ -276,7 +276,7 @@ html, body {
 .essay-h1 {
   margin: 0 0 6px 0;
   font-size: 14px;
-  font-weight: normal;
+  font-weight: bold;
   color: var(--ink-gold);
   line-height: 1.35;
 }
