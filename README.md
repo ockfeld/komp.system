@@ -41,4 +41,4 @@ komp.system/
 
 ## License
 
-© 2026 Också Stewart (ockfeld). All rights reserved.
+© 2026 Också Stewart (`ockfeld`). All rights reserved.
