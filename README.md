@@ -2,18 +2,6 @@
 
 Private collection entries (`OFÖRMÖGET_KOMPLEX_08`, `OFÖRMÖGET_KOMPLEX_09`, & `OFÖRMÖGET_KOMPLEX_10`) styled as a 90s PC-98 visual novel front-end for *oförmöget komplex*.
 
-## Overview
-
-* **PRIVATE COLLECTION:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
-* **PUBLIC COLLECTION:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
-* **Typography:** OS-first MS Gothic ("MS Gothic", "ＭＳ ゴシック") with additional self-hosted fallback `MS Gothic` (`site_assets/MS-Gothic.woff2` with preload support) across all dialogue boxes, navigation controls, and essay panes.
-
-## Entries
-
-* **ENTRY 08 (`2026-11-27`):** *Conviction Over Fidelity: From Demo Tape Authority to the Shattering of Silence*
-* **ENTRY 09 (`2026-12-03`):** *Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn*
-* **ENTRY 10 (`2026-12-07`):** *The Invariant Archetype: Mr. Gone, Weather Report, and the Mechanics of Perpetration*
-
 ## Project Structure
 
 ```text
@@ -29,6 +17,19 @@ komp.system/
     ├── badge_private09.svg           # Entry 09 footer badge
     └── badge_private10.svg           # Entry 10 footer badge
 ```
+
+## Overview
+
+* **PRIVATE COLLECTION:** [ockfeld.github.io/komp.system/](https://ockfeld.github.io/komp.system/)
+* **PUBLIC COLLECTION:** [ockfeld.github.io/komplex/](https://ockfeld.github.io/komplex/)
+* **Typography:** OS-first MS Gothic ("MS Gothic", "ＭＳ ゴシック") with additional self-hosted fallback `MS Gothic` (`site_assets/MS-Gothic.woff2` with preload support) across all dialogue boxes, navigation controls, and essay panes.
+
+## Entries
+
+* **ENTRY 08 (`2026-11-27`):** *Conviction Over Fidelity: From Demo Tape Authority to the Shattering of Silence*
+* **ENTRY 09 (`2026-12-03`):** *Context, Timing, and Acoustic Anchors: Mirage and Nuclear Burn*
+* **ENTRY 10 (`2026-12-07`):** *The Invariant Archetype: Mr. Gone, Weather Report, and the Mechanics of Perpetration*
+
 
 ## Related Links
 
