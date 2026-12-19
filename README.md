@@ -37,3 +37,8 @@ komp.system/
 * [oförmöget komplex](https://oformogetkomplex.blogspot.com/)
 * [ömma stjärna, min älskade](https://omma-stjarna.blogspot.com/)
 * [THE OCKFELD REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+
+
+## License
+
+© 2026 Också Stewart (ockfeld). All rights reserved.
